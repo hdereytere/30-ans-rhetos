@@ -302,7 +302,7 @@ footer .chalk{font-size:28px;color:var(--chalk);display:block;margin-bottom:4px}
    FORM_ENDPOINT : URL d'un service de collecte (ex. Formspree, Getform, Google Apps Script).
    Les réponses y sont envoyées en JSON. Laisser vide pour passer par e-mail.
    ORGA_EMAIL : adresse qui reçoit les réponses si pas d'endpoint (ou en secours). */
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINT = "https://formspree.io/f/xbgyoddr";
 const ORGA_EMAIL = "hdereytere@gmail.com,helene@truegem.be";
 
 const lieux = [
@@ -368,7 +368,7 @@ form.addEventListener('submit', async e=>{
   if (FORM_ENDPOINT) {
     const b = form.querySelector('.btn'); b.disabled = true; b.textContent = 'Envoi…';
     try {
-      const r = await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)});
+      const r = await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({...d,_subject:`Rhéto 1996 – réponse de ${d.prenom} ${d.nom}`})});
       sent = r.ok;
     } catch(_) {}
     b.disabled = false; b.textContent = 'Rendre ma copie';
