@@ -37,7 +37,8 @@ h1,h2,h3{line-height:1.05;margin:0}
 .years .arrow{font-size:28px;color:var(--yellow);display:block;margin:4px 0}
 .years .note{font-size:20px;color:#cfe3d6;display:block;margin-top:8px}
 .sponge{position:absolute;right:18px;bottom:-6px;font-size:15px;color:#cfe3d6;opacity:.8;z-index:1}
-.cta{display:inline-block;margin-top:22px;background:var(--yellow);color:#1d2129;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none;box-shadow:0 4px 0 #b8951f;font-size:17px}
+.hero p.orga{font-size:20px;margin-top:12px;color:#cfe3d6}.hero p.orga b{color:var(--chalk);font-weight:700}
+.cta{display:inline-block;margin-top:18px;background:var(--yellow);color:#1d2129;font-weight:700;padding:14px 22px;border-radius:10px;text-decoration:none;box-shadow:0 4px 0 #b8951f;font-size:17px}
 .cta:hover{transform:translateY(1px);box-shadow:0 3px 0 #b8951f}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.years{order:-1}.years .y{display:inline;font-size:64px}.years .arrow{display:inline;margin:0 8px}.sponge{display:none}}
 </style>
@@ -47,6 +48,7 @@ h1,h2,h3{line-height:1.05;margin:0}
       <span class="kicker chalk">Save the date !</span>
       <h1 class="chalk">Rhéto 1996<span>30 ans déjà… (on a vérifié deux fois)</span></h1>
       <p>Collège Notre-Dame de Bellevue, Dinant. Il y a trente ans, nous étions <b>96 rhétoriciens</b> à quitter les bancs en jurant qu'on se reverrait « tous les ans ». Petit retard à l'allumage. On rattrape ça en <b>mars 2027</b> — et vous avez votre mot à dire.</p>
+      <p class="orga hand">Organisé par <b>Hélène DR</b> &amp; <b>Hélène B</b>, toutes deux de la <b>6B</b>.</p>
       <a class="cta" href="#interro">Je passe l'interro (2 minutes)</a>
     </div>
     <div class="years chalk" aria-label="1996 à 2026">
@@ -176,7 +178,7 @@ label.f input:focus,textarea:focus{outline:none;border-color:var(--blue)}
     <header>
       <div>
         <h2>Interro surprise de rhéto</h2>
-        <p class="sub">8 questions · aucune calculatrice nécessaire · copier sur le voisin vivement encouragé.<br>Merci de rendre ta copie <b>avant le 31 janvier 2027</b>.</p>
+        <p class="sub">8 questions · aucune calculatrice nécessaire · copier sur le voisin vivement encouragé.<br>Merci de rendre ta copie <b>avant le 31 janvier 2027</b>.<br>Surveillance assurée par Hélène DR &amp; Hélène B (6B).</p>
       </div>
       <div class="score" aria-hidden="true">…/20<small>à remplir par le prof</small></div>
     </header>
@@ -248,7 +250,6 @@ label.f input:focus,textarea:focus{outline:none;border-color:var(--blue)}
       <h3><span class="n">Q7.</span>Quel budget par personne ?<span class="pts">(3 pts)</span></h3>
       <p class="hint">Hors boissons après le repas. Conversion en francs belges offerte par le cours d'éco.</p>
       <div class="opts">
-        <label class="opt"><input type="radio" name="budget" value="Moins de 30 €"><span>Moins de 30 €<small class="bef">≈ moins de 1.210 BEF</small></span></label>
         <label class="opt"><input type="radio" name="budget" value="30 à 50 €"><span>30 à 50 €<small class="bef">≈ 1.210 à 2.017 BEF</small></span></label>
         <label class="opt"><input type="radio" name="budget" value="50 à 70 €"><span>50 à 70 €<small class="bef">≈ 2.017 à 2.824 BEF</small></span></label>
       </div>
@@ -266,13 +267,18 @@ label.f input:focus,textarea:focus{outline:none;border-color:var(--blue)}
       <button class="btn" type="submit">Rendre ma copie</button>
       <span class="err" id="err" role="alert"></span>
     </div>
-    <p class="sub" style="margin-top:14px">Tes coordonnées servent uniquement à organiser la soirée. Aucune réponse ne sera transmise à tes parents.</p>
+    <p class="sub" style="margin-top:14px">Une fois ta copie rendue, un bouton te permet de t'envoyer un e-mail avec toutes tes réponses.<br>Tes coordonnées servent uniquement à organiser la soirée. Aucune réponse ne sera transmise à tes parents.</p>
   </form>
 
   <div class="sheet done hide" id="done" tabindex="-1">
     <div class="score">20/20</div>
     <h3 id="doneTitle">Copie rendue !</h3>
     <p id="doneText">Merci ! Tu recevras les infos définitives dès que le conseil de classe aura délibéré.</p>
+    <div id="selfCopy">
+      <p>Garde une trace de tes réponses : envoie-toi une copie par e-mail.</p>
+      <p><a class="btn" id="selfBtn" href="#" style="text-decoration:none;display:inline-block">M'envoyer une copie par e-mail</a></p>
+      <p class="sub" id="selfTxt"></p>
+    </div>
     <div id="fallback" class="hide">
       <p>Dernière étape : envoie tes réponses à l'organisateur<span id="orgaTxt"></span>.</p>
       <p><a class="btn" id="mailBtn" href="#" style="text-decoration:none;display:inline-block">Envoyer par e-mail</a>
@@ -292,7 +298,8 @@ footer .chalk{font-size:28px;color:var(--chalk);display:block;margin-bottom:4px}
 <footer>
   <div class="wrap">
     <span class="chalk">Fais tourner : on doit retrouver les 96 !</span>
-    Transfère cette page aux anciens de ta classe — surtout à ceux qui n'ont jamais rendu un devoir à temps.
+    Transfère cette page aux anciens de ta classe — surtout à ceux qui n'ont jamais rendu un devoir à temps.<br>
+    Organisation : Hélène DR &amp; Hélène B (6B) · <a href="mailto:hdereytere@gmail.com" style="color:var(--yellow)">hdereytere@gmail.com</a> · <a href="mailto:helene@truegem.be" style="color:var(--yellow)">helene@truegem.be</a>
   </div>
 </footer>
 
@@ -382,6 +389,9 @@ function showDone(d, sent){
   document.getElementById('doneText').textContent = d.interesse === 'Oui'
     ? 'Tu recevras les infos définitives dès que le conseil de classe aura délibéré. Pense déjà à la photo de classe.'
     : 'On te gardera une place au chaud pour les 40 ans.';
+  const txt0 = recapText(d);
+  document.getElementById('selfBtn').href = `mailto:${d.email}?subject=${encodeURIComponent('Mes réponses – Rhéto 1996, 30 ans')}&body=${encodeURIComponent('Voici une copie de tes réponses au sondage des 30 ans de rhéto (Collège ND de Bellevue, 1996).\n\n'+txt0+'\n\nOrganisation : Hélène DR & Hélène B (6B) – hdereytere@gmail.com, helene@truegem.be')}`;
+  document.getElementById('selfTxt').textContent = `Ta messagerie s'ouvre avec un e-mail prêt à partir vers ${d.email} : il ne reste qu'à cliquer sur Envoyer.`;
   const fb = document.getElementById('fallback');
   fb.classList.toggle('hide', sent);
   if (!sent) {
