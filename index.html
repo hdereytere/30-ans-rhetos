@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Save the date – Rhéto 1996, 30 ans</title>
-<meta name="claude:search" content="Page « Save the date » pour une soirée de retrouvailles des 30 ans de sortie de rhéto, promotion 1996. Un tableau noir à la craie annonce l'événement, puis un sondage façon interro surprise sur feuille quadrillée demande disponibilités, lieu, formule et budget. Invitation et formulaire d'inscription de réunion d'anciens élèves.">
+<meta name="claude:search" content="Page « Save the date » pour une soirée de retrouvailles des 30 ans de sortie de rhéto, promotion 1996. Un tableau noir à la craie annonce l'événement, puis un formulaire façon interro surprise sur feuille quadrillée recueille coordonnées et participation. Invitation et formulaire d'inscription de réunion d'anciens élèves.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Kalam:wght@400;700&family=Work+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -47,15 +47,15 @@ h1,h2,h3{line-height:1.05;margin:0}
     <div>
       <span class="kicker chalk">Save the date !</span>
       <h1 class="chalk">Rhéto 1996<span>30 ans déjà… (on a vérifié deux fois)</span></h1>
-      <p>Collège Notre-Dame de Bellevue, Dinant. Il y a trente ans, nous étions <b>96 rhétoriciens</b> à quitter les bancs en jurant qu'on se reverrait « tous les ans ». Petit retard à l'allumage. On rattrape ça en <b>mars 2027</b> — et vous avez votre mot à dire.</p>
+      <p>Collège Notre-Dame de Bellevue, Dinant. Il y a trente ans, nous étions <b>96 rhétoriciens</b> à quitter les bancs en jurant qu'on se reverrait « tous les ans ». Petit retard à l'allumage. On rattrape ça le <b>samedi 17 avril 2027</b>. Lieu et programme dévoilés très bientôt !</p>
       <p class="orga hand">Organisé par <b>Hélène DR</b> &amp; <b>Hélène B</b>, toutes deux de la <b>6B</b>.</p>
-      <a class="cta" href="#interro">Je passe l'interro (2 minutes)</a>
+      <a class="cta" href="#interro">Je m'inscris (1 minute)</a>
     </div>
     <div class="years chalk" aria-label="1996 à 2026">
       <span class="y old">1996</span>
       <span class="arrow">↓ quelques rides plus tard ↓</span>
       <span class="y">2026</span>
-      <span class="note">Retrouvailles : mars 2027</span>
+      <span class="note">Retrouvailles : samedi 17 avril 2027</span>
     </div>
   </div>
   <span class="sponge hand">ne pas effacer svp — M. le préfet</span>
@@ -73,7 +73,7 @@ h1,h2,h3{line-height:1.05;margin:0}
   <div class="wrap">
     <div><b>96</b><span>rhétos à retrouver</span></div>
     <div><b>30</b><span>ans (on ne dira pas lesquels ont le mieux vieilli)</span></div>
-    <div><b id="cd">—</b><span id="cdl">jours avant le 13 mars 2027</span></div>
+    <div><b id="cd">—</b><span id="cdl">jours avant le 17 avril 2027</span></div>
     <div><b>0</b><span>interro de math prévue. Juré.</span></div>
   </div>
 </section>
@@ -178,7 +178,7 @@ label.f input:focus,textarea:focus{outline:none;border-color:var(--blue)}
     <header>
       <div>
         <h2>Interro surprise de rhéto</h2>
-        <p class="sub">8 questions · aucune calculatrice nécessaire · copier sur le voisin vivement encouragé.<br>Merci de rendre ta copie <b>avant le 31 janvier 2027</b>.<br>Surveillance assurée par Hélène DR &amp; Hélène B (6B).</p>
+        <p class="sub">2 questions · aucune calculatrice nécessaire · copier sur le voisin vivement encouragé.<br>Merci de rendre ta copie <b>avant le 31 janvier 2027</b>.<br>Surveillance assurée par Hélène DR &amp; Hélène B (6B).</p>
       </div>
       <div class="score" aria-hidden="true">…/20<small>à remplir par le prof</small></div>
     </header>
@@ -186,81 +186,25 @@ label.f input:focus,textarea:focus{outline:none;border-color:var(--blue)}
     <div id="part1">
     <!-- Q1 -->
     <div class="q">
-      <h3><span class="n">Q1.</span>Nom, prénom, et comment te joindre<span class="pts">(2 pts)</span></h3>
+      <h3><span class="n">Q1.</span>Nom, prénom, et comment te joindre<span class="pts">(10 pts)</span></h3>
       <p class="hint">Le nom de jeune fille aide beaucoup à la reconnaissance faciale. Le surnom de l'époque aussi.</p>
       <div class="fields">
         <label class="f">Nom <span class="req">*</span><input name="nom" id="nom" autocomplete="family-name" required></label>
         <label class="f">Prénom <span class="req">*</span><input name="prenom" id="prenom" autocomplete="given-name" required></label>
         <label class="f">Adresse e-mail <span class="req">*</span><input type="email" name="email" id="email" autocomplete="email" required></label>
-        <label class="f">Téléphone / GSM<input type="tel" name="telephone" id="telephone" autocomplete="tel" placeholder="04xx/xx.xx.xx"></label>
+        <label class="f">Téléphone / GSM <span class="req">*</span><input type="tel" name="telephone" id="telephone" autocomplete="tel" placeholder="04xx/xx.xx.xx" required></label>
       </div>
     </div>
 
     <!-- Q2 -->
     <div class="q">
-      <h3><span class="n">Q2.</span>Es-tu partant(e) pour ces retrouvailles ?<span class="pts">(3 pts)</span></h3>
+      <h3><span class="n">Q2.</span>Je participe aux retrouvailles du samedi 17 avril 2027<span class="pts">(10 pts)</span></h3>
       <p class="hint">Réponse « peut-être » non acceptée. Le conseil de classe a tranché.</p>
       <div class="opts" role="radiogroup">
-        <label class="opt"><input type="radio" name="interesse" value="Oui" required><span>Oui, évidemment !<small>J'ai déjà ressorti ma veste en jean</small></span></label>
-        <label class="opt"><input type="radio" name="interesse" value="Non"><span>Non, pas cette fois<small>Mais je vous embrasse</small></span></label>
+        <label class="opt"><input type="radio" name="participe" value="Oui" required><span>Oui, j'y serai !<small>J'ai déjà ressorti ma veste en jean</small></span></label>
+        <label class="opt"><input type="radio" name="participe" value="Non"><span>Non, pas cette fois<small>Mais je vous embrasse</small></span></label>
       </div>
     </div>
-    </div>
-
-    <p class="red-note hide" id="nonNote">Dommage ! Laisse quand même un petit mot à la question 8, ça fera plaisir.</p>
-
-    <div id="part2">
-    <!-- Q3 -->
-    <div class="q">
-      <h3><span class="n">Q3.</span>Quelle(s) date(s) te convien(nen)t ?<span class="pts">(2 pts)</span></h3>
-      <p class="hint">Coche les deux si tu es flexible (bonus de sympathie).</p>
-      <div class="opts">
-        <label class="opt date"><input type="checkbox" name="dates" value="Samedi 13/03/2027"><span><small>Samedi</small><b>13 mars 2027</b></span></label>
-        <label class="opt date"><input type="checkbox" name="dates" value="Samedi 27/03/2027"><span><small>Samedi</small><b>27 mars 2027</b></span></label>
-      </div>
-    </div>
-
-    <!-- Q4 -->
-    <div class="q">
-      <h3><span class="n">Q4.</span>Où ça ?<span class="pts">(3 pts)</span></h3>
-      <p class="hint">Une réponse par ligne. Plusieurs « oui » autorisés.</p>
-      <div id="lieux"></div>
-    </div>
-
-    <!-- Q5 -->
-    <div class="q">
-      <h3><span class="n">Q5.</span>Quelle formule pour le repas ?<span class="pts">(3 pts)</span></h3>
-      <div class="opts">
-        <label class="opt"><input type="radio" name="repas" value="Walking dinner"><span>Walking dinner<small>On circule, on papote, on devine qui est qui</small></span></label>
-        <label class="opt"><input type="radio" name="repas" value="Souper à table"><span>Souper assis à table<small>Plan de table façon réfectoire, sans le pain gris</small></span></label>
-      </div>
-    </div>
-
-    <!-- Q6 -->
-    <div class="q">
-      <h3><span class="n">Q6.</span>Et après le repas ?<span class="pts">(2 pts)</span></h3>
-      <div class="opts">
-        <label class="opt"><input type="radio" name="soiree" value="Avec soirée / DJ"><span>Avec soirée &amp; DJ<small>Années 90 obligatoires, Macarena comprise</small></span></label>
-        <label class="opt"><input type="radio" name="soiree" value="Sans soirée / DJ"><span>Sans soirée<small>On a des lombaires et une baby-sitter à ménager</small></span></label>
-      </div>
-    </div>
-
-    <!-- Q7 -->
-    <div class="q">
-      <h3><span class="n">Q7.</span>Quel budget par personne ?<span class="pts">(3 pts)</span></h3>
-      <p class="hint">Hors boissons après le repas. Conversion en francs belges offerte par le cours d'éco.</p>
-      <div class="opts">
-        <label class="opt"><input type="radio" name="budget" value="30 à 50 €"><span>30 à 50 €<small class="bef">≈ 1.210 à 2.017 BEF</small></span></label>
-        <label class="opt"><input type="radio" name="budget" value="50 à 70 €"><span>50 à 70 €<small class="bef">≈ 2.017 à 2.824 BEF</small></span></label>
-      </div>
-    </div>
-    </div>
-
-    <!-- Q8 -->
-    <div class="q">
-      <h3><span class="n">Q8.</span>Question bonus, facultative<span class="pts">(2 pts)</span></h3>
-      <p class="hint">Une idée, une anecdote, ou des nouvelles d'un(e) ancien(ne) qu'on aurait perdu(e) de vue ? Toutes les adresses de 1996 ne répondent plus.</p>
-      <textarea name="commentaire" id="commentaire" placeholder="Ex. : j'ai encore le numéro de Machin, et la photo de classe de 5e…"></textarea>
     </div>
 
     <div class="submit">
@@ -312,54 +256,23 @@ footer .chalk{font-size:28px;color:var(--chalk);display:block;margin-bottom:4px}
 const FORM_ENDPOINT = "https://formspree.io/f/xbgyoddr";
 const ORGA_EMAIL = "hdereytere@gmail.com,helene@truegem.be";
 
-const lieux = [
-  ["college","Au Collège","Retour sur les bancs. Promis, pas d'appel nominal."],
-  ["dinant","À Dinant","Entre la Collégiale, la Citadelle et les couques."],
-  ["namur","Région de Namur","Pour ceux qui ont émigré… à 30 km."]
-];
-document.getElementById('lieux').innerHTML = lieux.map(([k,t,s])=>`
-  <div class="yn"><div class="lbl"><b>${t}</b><small>${s}</small></div>
-  <div class="opts">
-    <label class="opt"><input type="radio" name="lieu_${k}" value="Oui"><span>Oui</span></label>
-    <label class="opt"><input type="radio" name="lieu_${k}" value="Non"><span>Non</span></label>
-  </div></div>`).join('');
-
 /* compte à rebours */
-const target = new Date(2027,2,13);
+const target = new Date(2027,3,17);
 const now = new Date(); now.setHours(0,0,0,0);
 const days = Math.round((target-now)/864e5);
 const cd = document.getElementById('cd'), cdl = document.getElementById('cdl');
 if (days > 0) cd.textContent = days; else { cd.textContent = 'Jour J'; cdl.textContent = 'c\'est maintenant !'; }
 
 const form = document.getElementById('form');
-const part2 = document.getElementById('part2'), nonNote = document.getElementById('nonNote');
-form.addEventListener('change', e=>{
-  if (e.target.name === 'interesse') {
-    const no = e.target.value === 'Non';
-    part2.classList.toggle('hide', no); nonNote.classList.toggle('hide', !no);
-  }
-});
-
 const val = n => (form.querySelector(`[name="${n}"]:checked`)||{}).value || '';
 function collect(){
-  const d = {
+  return {
     nom: form.nom.value.trim(), prenom: form.prenom.value.trim(),
     email: form.email.value.trim(), telephone: form.telephone.value.trim(),
-    interesse: val('interesse')
+    participe: val('participe')
   };
-  if (d.interesse === 'Oui') {
-    d.dates = [...form.querySelectorAll('[name="dates"]:checked')].map(i=>i.value).join(' + ') || '—';
-    d.lieu_college = val('lieu_college') || '—';
-    d.lieu_dinant = val('lieu_dinant') || '—';
-    d.lieu_namur = val('lieu_namur') || '—';
-    d.repas = val('repas') || '—';
-    d.soiree = val('soiree') || '—';
-    d.budget = val('budget') || '—';
-  }
-  d.commentaire = form.commentaire.value.trim();
-  return d;
 }
-const labels = {nom:'Nom',prenom:'Prénom',email:'E-mail',telephone:'Téléphone',interesse:'Intéressé(e)',dates:'Dates possibles',lieu_college:'Au Collège',lieu_dinant:'À Dinant',lieu_namur:'Région de Namur',repas:'Formule repas',soiree:'Soirée / DJ',budget:'Budget',commentaire:'Commentaire'};
+const labels = {nom:'Nom',prenom:'Prénom',email:'E-mail',telephone:'Téléphone',participe:'Je participe le samedi 17/04/2027'};
 const recapText = d => Object.entries(d).map(([k,v])=>`${labels[k]} : ${v||'—'}`).join('\n');
 
 const err = document.getElementById('err');
@@ -369,7 +282,8 @@ form.addEventListener('submit', async e=>{
   const d = collect();
   if (!d.nom || !d.prenom) return err.textContent = 'Nom et prénom, s\'il te plaît — même au fond de la classe.';
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)) return err.textContent = 'Cette adresse e-mail a l\'air d\'avoir séché les cours.';
-  if (!d.interesse) return err.textContent = 'Question 2 : oui ou non ? Le préfet attend.';
+  if (d.telephone.replace(/\D/g,'').length < 9) return err.textContent = 'Il manque ton numéro de GSM — promis, pas pour t\'appeler pendant le cours.';
+  if (!d.participe) return err.textContent = 'Question 2 : oui ou non ? Le préfet attend.';
 
   let sent = false;
   if (FORM_ENDPOINT) {
@@ -385,12 +299,12 @@ form.addEventListener('submit', async e=>{
 
 function showDone(d, sent){
   form.classList.add('hide'); done.classList.remove('hide');
-  document.getElementById('doneTitle').textContent = d.interesse === 'Oui' ? `Copie rendue, ${d.prenom} !` : `Merci ${d.prenom} !`;
-  document.getElementById('doneText').textContent = d.interesse === 'Oui'
-    ? 'Tu recevras les infos définitives dès que le conseil de classe aura délibéré. Pense déjà à la photo de classe.'
+  document.getElementById('doneTitle').textContent = d.participe === 'Oui' ? `Copie rendue, ${d.prenom} !` : `Merci ${d.prenom} !`;
+  document.getElementById('doneText').textContent = d.participe === 'Oui'
+    ? 'Rendez-vous le samedi 17 avril 2027 ! Tu recevras le lieu et le programme par e-mail très bientôt. Pense déjà à la photo de classe.'
     : 'On te gardera une place au chaud pour les 40 ans.';
   const txt0 = recapText(d);
-  document.getElementById('selfBtn').href = `mailto:${d.email}?subject=${encodeURIComponent('Mes réponses – Rhéto 1996, 30 ans')}&body=${encodeURIComponent('Voici une copie de tes réponses au sondage des 30 ans de rhéto (Collège ND de Bellevue, 1996).\n\n'+txt0+'\n\nOrganisation : Hélène DR & Hélène B (6B) – hdereytere@gmail.com, helene@truegem.be')}`;
+  document.getElementById('selfBtn').href = `mailto:${d.email}?subject=${encodeURIComponent('Mes réponses – Rhéto 1996, 30 ans')}&body=${encodeURIComponent('Voici une copie de tes réponses à l\'inscription aux 30 ans de rhéto (Collège ND de Bellevue, 1996).\n\n'+txt0+'\n\nOrganisation : Hélène DR & Hélène B (6B) – hdereytere@gmail.com, helene@truegem.be')}`;
   document.getElementById('selfTxt').textContent = `Ta messagerie s'ouvre avec un e-mail prêt à partir vers ${d.email} : il ne reste qu'à cliquer sur Envoyer.`;
   const fb = document.getElementById('fallback');
   fb.classList.toggle('hide', sent);
